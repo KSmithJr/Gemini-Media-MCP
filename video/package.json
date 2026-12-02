@@ -1,0 +1,20 @@
+{
+  "name": "gemini-video-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Gemini Omni Flash video generation and editing as tools for Claude",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

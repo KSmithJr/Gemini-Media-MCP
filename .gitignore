@@ -1,0 +1,5 @@
+node_modules/
+build/
+.env
+generated-images/
+generated-videos/
